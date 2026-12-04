@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.product.evidence.v1",
+ "repository": "cain-engine-guardian-scorecard",
+ "component": "guardian-scorecard",
+ "description": "Guardian scorecard: deterministic governance score with evidence",
+ "recorded_at": "2026-12-04T12:17:28.941654Z",
+ "command": "python3 -m pytest -q guardian-scorecard",
+ "exit_code": 0,
+ "python": "3.14.4",
+ "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+ "summary": "============================== 8 passed in 1.05s ===============================",
+ "evidence_sha256": "5242143847812cd76dabade51037054f5b54162b00271898c7cca7513fb717e0",
+ "source_withheld": true,
+ "limits": [
+  "Test transcript, not a production assessment.",
+  "Engine source withheld under the IP rule.",
+  "No external attestation.",
+  "Constructed tests; not customer data."
+ ]
+}
